@@ -1,0 +1,12 @@
+Credit Card Information;OR
+	Discover credentials;OR
+		Find written creds
+		Social engineering
+	Bad payment system;OR
+		Exploit web vulnerability;AND
+			Identify vulnerability
+			Develop exploit
+		Tamper third-party integration
+	Network interception;AND
+		Rogue Wi-Fi
+		Compromised network device
